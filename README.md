@@ -214,7 +214,7 @@ Spring-Boot-API-Testing/
 
 ## Storage Note
 
-This project currently uses an in-memory `ConcurrentHashMap` for task storage. It does not use a database, and task data is reset when the application restarts.
+This project uses an in-memory `ConcurrentHashMap` to store task data. No database or persistent storage is configured. All task data is cleared when the application stops or restarts.
 
 ## Project Goals
 
