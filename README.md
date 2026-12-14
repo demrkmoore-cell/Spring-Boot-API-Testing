@@ -214,7 +214,7 @@ Spring-Boot-API-Testing/
 
 ## Storage Note
 
-This project currently uses an in-memory `HashMap` for task storage. It does not use a database, and task data is reset when the application restarts.
+This project currently uses an in-memory `ConcurrentHashMap` for task storage. It does not use a database, and task data is reset when the application restarts.
 
 ## Project Goals
 
@@ -223,7 +223,7 @@ This project demonstrates practical experience with:
 - Java and Spring Boot REST API development.
 - HTTP methods and status code verification.
 - Positive and negative API testing.
-- Request validation and boundary testing.
+- Request validation and input-length limit testing.
 - Controller testing with mocked dependencies.
 - Integration testing against a running web application.
 - Maven-based automated test execution.
